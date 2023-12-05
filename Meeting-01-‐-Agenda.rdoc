@@ -3,17 +3,17 @@ Date/Location: 04-December-2023 at 10:00 PM in Dhaka (in Zoom Meeting).
 
 Information Updates/Reminders
 =============================
-•	The next 12-16 weeks, we will work on a project. \n
-•	We have to set a project name which we will work on. \n
-•	We have to set some rules about our coding standards and documentation. \n
-•	Everyone should be able to use git, GitHub wikis, Trello, Zoom, and Discord. \n
+•	The next 12-16 weeks, we will work on a project. 
+•	We have to set a project name which we will work on. 
+•	We have to set some rules about our coding standards and documentation. 
+•	Everyone should be able to use git, GitHub wikis, Trello, Zoom, and Discord. 
 
 Decisions Needed
 ================
-•	Decision about the project name. \n
-•	Decision about the programming language the team will use in the project. \n
-•	Decision about the frameworks the team will use in the project. \n
-•	Decision about the coding standards the team will use in the project. \n
+•	Decision about the project name. 
+•	Decision about the programming language the team will use in the project. 
+•	Decision about the frameworks the team will use in the project. 
+•	Decision about the coding standards the team will use in the project. 
 
 General Items
 =============
