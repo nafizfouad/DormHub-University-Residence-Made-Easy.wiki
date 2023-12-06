@@ -1,3 +1,5 @@
+Software Quality Assurance(SQA) course project on "Hall Management System".
+
 Greetings From
 * Md. Shagor Hossain
 * Omar Faruk Hridoy 
