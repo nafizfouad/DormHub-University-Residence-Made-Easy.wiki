@@ -2,10 +2,7 @@
 
 
 
-CODING PRINCIPLE OF OUR SQA PROJECT
-
-
-Hall Management System
+CODING PRINCIPLE OF OUR SQA PROJECT of "Hall Management System"
 
 
 
