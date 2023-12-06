@@ -1,22 +1,34 @@
 Date/Location: 04-12-2023, Savar, Dhaka.
+
 Attendees: Shagor, Omar, Uosmoy, Babor, Nafiz.
+
 Start Time: 10:00 PM 
+
 End Time: 10:45 PM 
+
 
 Decisions 
 ========= 
 •	We will work on the “Hall Management System”. 
+
 •	We will work on Python programming language.
-•	We will work on  framework.
+
+•	We will work on the Django framework.
 
 Actions 
 ======= 
 1.	Create a Trello board.
+
 2.	Create a GitHub repo.
+
 3.	Create a GitHub Wiki page.
+
 4.	Create a discord channel.
+
 5.	Selecting Coding Principle.
+
 6.	Selecting Documentation.
+
 
 Work Distribution
 =================
