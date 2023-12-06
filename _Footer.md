@@ -1,5 +1,4 @@
-**Greeting From **
-
+Greetings From
 * Md. Shagor Hossain
 * Omar Faruk Hridoy 
 * Munadim Ahsan Uosmoy
