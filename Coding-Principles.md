@@ -3,7 +3,9 @@ CODING PRINCIPLE OF OUR SQA PROJECT of "Hall Management System"
 Naming Conventions
 ==================
 1. Variable names must be in lowercase. 
-Example: librarysystem, myname, studentId
+```
+librarysystem, myname, studentId
+```
  
 2. Names representing constants (final variables) must be all uppercase using underscore to separate words. 
 Example: MAX_VALUE, PI, MIN_VALUE, DEFAULT_TIMEOUT, ERROR_CODE, DATABASE_NAME.
