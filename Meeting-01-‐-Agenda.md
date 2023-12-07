@@ -1,6 +1,6 @@
 
 Date/Location: 04-December-2023 at 10:00 PM in Dhaka (in Zoom Meeting).
-
+Meeting Link : [https://us04web.zoom.us/j/77876463334?pwd=mxzVWfysUKWmoaFNrcb61CDs4eqtnF.1](https://us04web.zoom.us/j/77876463334?pwd=mxzVWfysUKWmoaFNrcb61CDs4eqtnF.1&fbclid=IwAR2hGmP6-PfLSdlgcLTgHx_Z-gwpW0kx88JB4US3bajO51nDwdK3JnxRk4A)
 Information Updates/Reminders
 =============================
 •	The next 12-16 weeks, we will work on a project. <br>
