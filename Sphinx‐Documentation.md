@@ -32,7 +32,7 @@ It contains:
 ```
 make simplepdf
 ```
-##if-builder
+## if-builder
 if-builder can be used to define builder specific content. 
 The content of the directive gets added to the documentation only, if the provided directive
 argument matches the chosen builder name. The argument is case-insensitive. 
@@ -44,21 +44,21 @@ argument matches the chosen builder name. The argument is case-insensitive.
 .. if-builder:: html
  .. toctree::
 ```
-##if-include 
+## if-include 
 if-include can be used to include files only when the specified builder is used. This is the same
 as using a include nested in a if-builder statement. You can list multiple files and use different
 builders. 
 ```
 .. if-include:: simplepdf
 ```
-##pdf-include
+## pdf-include
 includes a PDF file inside the the HTML code. The browser decides mostly, what kind of PDFviewer. 
 ```
 .. pdf-include:: _static/SimplePDF_test.pdf
 ```
-##Predefined css classes 
+## Predefined css classes 
 
-###Page-Breaks
+### Page-Breaks
 Some Sphinx directives allow to use the option :class: . 
 If this is set to break , then a page break will be introduced in front of the element. 
 ```
@@ -66,12 +66,12 @@ If this is set to break , then a page break will be introduced in front of the e
  :file: example.csv
  :class: break
 ```
-###Page Orientation
+### Page Orientation
 The default orientation is portrait. To change the page orientation for a side, you can add the css
 class ssp-landscape to 
-*directives supporting the option :class:
-*or by using the .. rst-class:: directive in the document with classes as arguments 
-*or by using the .. container:: directive with the options for the used classes 
+* directives supporting the option :class:
+* or by using the .. rst-class:: directive in the document with classes as arguments 
+* or by using the .. container:: directive with the options for the used classes 
 ```
 .. rst-class:: break_before, ssp-landscape, break_after
 .. csv-table:: CSV Table
@@ -83,13 +83,13 @@ class ssp-landscape to
  :file: /_static/example.csv
  :header-rows: 2
 ```
-##Table content wrap 
+## Table content wrap 
 ```
 .. list-table::
  :widths: 10,80
  :class: ssp-table-wrap
 ```
-##Table Size
+## Table Size
 ```
 .. container:: break_before ssp-landscape
  .. csv-table:: CSV Table
