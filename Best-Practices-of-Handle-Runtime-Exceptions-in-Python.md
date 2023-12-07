@@ -37,7 +37,9 @@ Handling runtime exceptions (also known as runtime errors or exceptions) in Pyth
         # handle file not found error
     ```
 
-3. **Log Exceptions:**
+**Log Exceptions:**
+==========================
+
 
    - Use logging to record information about exceptions. This aids in debugging and understanding the context in which an exception occurred.
 
@@ -50,7 +52,9 @@ Handling runtime exceptions (also known as runtime errors or exceptions) in Pyth
         logging.error(f"An exception occurred: {e}")
     ```
 
-4. **Handle Exceptions Appropriately:**
+**Handle Exceptions Appropriately:**
+==========================
+
 
    - Handle exceptions in a way that makes sense for your application.
    - It might involve displaying an error message to the user, logging the error, or attempting to recover from the error gracefully.
@@ -63,12 +67,16 @@ Handling runtime exceptions (also known as runtime errors or exceptions) in Pyth
         # handle the error appropriately
     ```
 
-5. **Raise Exceptions Sparingly:**
+**Raise Exceptions Sparingly:**
+==========================
+
 
    - Raise exceptions only when necessary. Don't use exceptions for normal flow control.
    - If possible, use built-in functions or methods that handle errors gracefully and return useful values or error codes.
 
-6. **Use `else` and `finally` Blocks:**
+**Use `else` and `finally` Blocks:**
+==========================
+
 
    - The `else` block is executed if no exceptions are raised in the `try` block.
    - The `finally` block always executes, regardless of whether an exception is raised or not. It is useful for cleanup actions.
@@ -84,7 +92,9 @@ Handling runtime exceptions (also known as runtime errors or exceptions) in Pyth
         # code to run regardless of an exception
     ```
 
-7. **Custom Exceptions:**
+**Custom Exceptions:**
+==========================
+
 
    - Consider creating custom exception classes when appropriate. This can help make your code more readable and maintainable.
 
