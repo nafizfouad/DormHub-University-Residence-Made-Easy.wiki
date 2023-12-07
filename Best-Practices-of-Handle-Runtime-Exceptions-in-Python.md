@@ -9,7 +9,7 @@ Handling runtime exceptions (also known as runtime errors or exceptions) in Pyth
    - Catch the specific exceptions that you expect might occur in the `except` block.
 
 
-    ```python
+    ```
     try:
         # code that might raise an exception
     except SomeSpecificException as e:
