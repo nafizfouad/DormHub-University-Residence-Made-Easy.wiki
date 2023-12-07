@@ -2,7 +2,8 @@
 ***
 Handling runtime exceptions (also known as runtime errors or exceptions) in Python is crucial for writing robust and reliable code. Here are some best practices for handling runtime exceptions in Python:
 
-1. **Use Try-Except Blocks:**
+**Use Try-Except Blocks:**
+==========================
 
    - Wrap the code that might raise an exception inside a `try` block.
    - Catch the specific exceptions that you expect might occur in the `except` block.
@@ -21,7 +22,8 @@ Handling runtime exceptions (also known as runtime errors or exceptions) in Pyth
         # optional block that always runs, exception or not
     ```
 
-2. **Catch Specific Exceptions:**
+**Catch Specific Exceptions:**
+==========================
 
    - Avoid using a bare `except` clause, as it catches all exceptions and may make it harder to debug.
    - Be specific about the exceptions you catch to avoid unintentionally hiding bugs.
