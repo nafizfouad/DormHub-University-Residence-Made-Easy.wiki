@@ -2,8 +2,8 @@
 ***
 Handling runtime exceptions (also known as runtime errors or exceptions) in Python is crucial for writing robust and reliable code. Here are some best practices for handling runtime exceptions in Python:
 
-1. Use Try-Except Blocks:
-=========================
+1. **Use Try-Except Blocks:**
+
    - Wrap the code that might raise an exception inside a `try` block.
    - Catch the specific exceptions that you expect might occur in the `except` block.
 
@@ -22,7 +22,7 @@ Handling runtime exceptions (also known as runtime errors or exceptions) in Pyth
     ```
 
 2. **Catch Specific Exceptions:**
-=================================
+
    - Avoid using a bare `except` clause, as it catches all exceptions and may make it harder to debug.
    - Be specific about the exceptions you catch to avoid unintentionally hiding bugs.
 
@@ -36,7 +36,7 @@ Handling runtime exceptions (also known as runtime errors or exceptions) in Pyth
     ```
 
 3. **Log Exceptions:**
-=============================
+
    - Use logging to record information about exceptions. This aids in debugging and understanding the context in which an exception occurred.
 
     ```python
@@ -49,7 +49,7 @@ Handling runtime exceptions (also known as runtime errors or exceptions) in Pyth
     ```
 
 4. **Handle Exceptions Appropriately:**
-=============================
+
    - Handle exceptions in a way that makes sense for your application.
    - It might involve displaying an error message to the user, logging the error, or attempting to recover from the error gracefully.
 
@@ -62,12 +62,12 @@ Handling runtime exceptions (also known as runtime errors or exceptions) in Pyth
     ```
 
 5. **Raise Exceptions Sparingly:**
-=============================
+
    - Raise exceptions only when necessary. Don't use exceptions for normal flow control.
    - If possible, use built-in functions or methods that handle errors gracefully and return useful values or error codes.
 
 6. **Use `else` and `finally` Blocks:**
-=============================
+
    - The `else` block is executed if no exceptions are raised in the `try` block.
    - The `finally` block always executes, regardless of whether an exception is raised or not. It is useful for cleanup actions.
 
@@ -83,7 +83,7 @@ Handling runtime exceptions (also known as runtime errors or exceptions) in Pyth
     ```
 
 7. **Custom Exceptions:**
-=============================
+
    - Consider creating custom exception classes when appropriate. This can help make your code more readable and maintainable.
 
     ```python
