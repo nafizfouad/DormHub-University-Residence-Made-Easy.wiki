@@ -78,10 +78,21 @@ float Value = (float) intValue;
 Loops
 =====
 1. Loop control statements must be included in the for() or while() construction. 
+
 for Loop:  
 ```
-sum = 0; for (i = 0; i < 100; i++)      sum += value[i]; 
-while Loop: boolean isDone = false;  while (!isDone) {                                }        
+sum = 0; 
+for (i = 0; i < 100; i++)
+     sum += value[i]; 
+```
+while Loop: 
+
+```
+boolean isDone = false; 
+while (!isDone) 
+{                               
+  //do something 
+}        
  ```
                
 Layout
