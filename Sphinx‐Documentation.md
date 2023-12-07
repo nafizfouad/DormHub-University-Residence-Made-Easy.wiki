@@ -23,7 +23,7 @@ Setup Sphinx
 Configure path to root directory. The path should point to the root directory of the project and looking at the project structure, from conf.py we should reach the root by going up two parent directories.
 ![](https://miro.medium.com/v2/resize:fit:640/format:webp/1*OlJexT1WRuXWltzXRfy1Ug.png)
 
-#Sphinx-Simple PDF
+# Sphinx-Simple PDF
 This Sphinx extension provides an easy way to build beautiful PDFs based on CSS rules. 
 It contains: 
 * A PDF specific, CSS based Sphinx theme: sphinx_simplepdf. 
