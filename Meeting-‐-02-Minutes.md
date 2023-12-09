@@ -1,4 +1,4 @@
-Date/Location: 10-12-2023, Savar, Dhaka.
+Date/Location: 08-12-2023, Savar, Dhaka.
 
 Attendees: Shagor, Omar, Uosmoy, Babor, Nafiz.
 
