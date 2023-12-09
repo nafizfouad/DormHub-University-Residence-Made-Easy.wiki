@@ -1,3 +1,25 @@
+Date/Location: 10-12-2023, Savar, Dhaka.
+Attendees: Shagor, Omar, Uosmoy, Babor, Nafiz.
+Start Time: 10:00 PM 
+End Time: 10:45 PM 
+
+Decisions 
+========= 
+•	Making SRS Documentation.
+•	Dividing the work to everyone.
+
+Actions 
+======= 
+1.	Introduction
+2.	Overall Description
+3.	External Interface Requirements
+4.	System Features
+5.	Other non-functional Requirements
+6.	Other Requirements
+
+Task
+====
+
 <html xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:w="urn:schemas-microsoft-com:office:word"
 xmlns:m="http://schemas.microsoft.com/office/2004/12/omml"
@@ -10,11 +32,6 @@ xmlns="http://www.w3.org/TR/REC-html40">
 <meta name=Originator content="Microsoft Word 15">
 <link rel=File-List
 href="file:///C:\Users\Admin\AppData\Local\Temp\msohtmlclip1\01\clip_filelist.xml">
-<!--[if gte mso 9]><xml>
- <o:OfficeDocumentSettings>
-  <o:AllowPNG/>
- </o:OfficeDocumentSettings>
-</xml><![endif]-->
 <link rel=themeData
 href="file:///C:\Users\Admin\AppData\Local\Temp\msohtmlclip1\01\clip_themedata.thmx">
 <link rel=colorSchemeMapping
@@ -45,6 +62,7 @@ href="file:///C:\Users\Admin\AppData\Local\Temp\msohtmlclip1\01\clip_colorscheme
    <w:DontFlipMirrorIndents/>
    <w:OverrideTableStyleHps/>
   </w:Compatibility>
+  <w:DoNotOptimizeForBrowser/>
   <m:mathPr>
    <m:mathFont m:val="Cambria Math"/>
    <m:brkBin m:val="before"/>
@@ -710,9 +728,14 @@ div.WordSection1
 <!--StartFragment-->
 
 
-Action-5 | Uosmoy | 10/12/2023
+Action | Allocated team   member(s) | deadline
 -- | -- | --
-
+Action-1 | Shagor | 10/12/2023
+Action-2 | Omar | 10/12/2023
+Action-3 | Nafiz | 10/12/2023
+Action-4 | Babor | 10/12/2023
+Action-5 | Uosmoy | 10/12/2023
+Action-6 | Shagor | 10/12/2023
 
 
 
@@ -720,3 +743,8 @@ Action-5 | Uosmoy | 10/12/2023
 </body>
 
 </html>
+
+
+
+
+
