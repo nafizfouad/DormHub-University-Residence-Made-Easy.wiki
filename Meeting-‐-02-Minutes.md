@@ -2,9 +2,9 @@ Date/Location: 08-12-2023, Savar, Dhaka.
 
 Attendees: Shagor, Omar, Uosmoy, Babor, Nafiz.
 
-Start Time: 10:00 PM 
+Start Time: 03:00 PM 
 
-End Time: 10:45 PM 
+End Time: 03:45 PM 
 
 
 Decisions 
