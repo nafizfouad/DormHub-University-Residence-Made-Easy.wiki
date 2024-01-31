@@ -195,12 +195,12 @@ user roles.
 • Data Encryption: Define encryption standards for sensitive data in transit
 and at rest.  
 # A Glossary
-• HMS: Hall Management System
-• HTTPS: Hyper Text Transfer Protocol
+• HMS: Hall Management System  
+• HTTPS: Hyper Text Transfer Protocol  
 # B Analysis Model
-• Use Case Diagram
-• Sequence Diagram
-• Flow Diagram
-• Class Diagram
+• Use Case Diagram  
+• Sequence Diagram  
+• Flow Diagram  
+• Class Diagram  
 # C Follow Up
 Changes will be made as per necessary throughout the whole development process.
