@@ -14,5 +14,5 @@ Project Members
 
 ------ CSE, JU
 
-![](https://w7.pngwing.com/pngs/437/522/png-transparent-jahangirnagar-university-school-college-dhaka-others-text-logo-symmetry.png)
+![](https://juniv.edu/images/logo-ju-small.png)
 
