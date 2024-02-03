@@ -11,6 +11,8 @@ Project Members
 * Munadim Ahsan Uosmoy
 * Nafiz Fouad Sarker
 * Afzal Hossain Babor
+
 --- CSE, JU
-![](https://commons.wikimedia.org/wiki/File:JU_logo.png)
+
+![](https://upload.wikimedia.org/wikipedia/commons/2/29/JU_logo.png)
 
