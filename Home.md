@@ -12,7 +12,7 @@ Project Members
 * Nafiz Fouad Sarker
 * Afzal Hossain Babor
 
---- CSE, JU
+------ CSE, JU
 
-![](https://upload.wikimedia.org/wikipedia/commons/2/29/JU_logo.png)
+![](https://w7.pngwing.com/pngs/437/522/png-transparent-jahangirnagar-university-school-college-dhaka-others-text-logo-symmetry.png)
 
