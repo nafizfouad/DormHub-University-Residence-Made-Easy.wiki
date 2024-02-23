@@ -1,3 +1,22 @@
+Date/Location: 09-02-2024, Savar, Dhaka.
+Attendees: Shagor, Omar, Uosmoy, Babor, Nafiz.
+Start Time: 10:00 PM 
+End Time: 10:45 PM 
+
+Decisions 
+=========
+•	Coding and unit testing of at least one feature.
+•	Dividing the work to everyone.
+
+Actions 
+=======
+1.	Varsity Admin – 1 feature
+2.	Hall Admin – 1 feature
+3.	Provost – 1 feature
+4.	Student – 1 feature
+5.	Staff – 1 feature
+
+
 <html xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:w="urn:schemas-microsoft-com:office:word"
 xmlns:m="http://schemas.microsoft.com/office/2004/12/omml"
@@ -634,21 +653,6 @@ href="file:///C:\Users\Admin\AppData\Local\Temp\msohtmlclip1\01\clip_colorscheme
 <!--
  /* Font Definitions */
  @font-face
-	{font-family:Courier;
-	panose-1:2 7 4 9 2 2 5 2 4 4;
-	mso-font-charset:0;
-	mso-generic-font-family:modern;
-	mso-font-format:other;
-	mso-font-pitch:fixed;
-	mso-font-signature:3 0 0 0 1 0;}
-@font-face
-	{font-family:Wingdings;
-	panose-1:5 0 0 0 0 0 0 0 0 0;
-	mso-font-charset:2;
-	mso-generic-font-family:auto;
-	mso-font-pitch:variable;
-	mso-font-signature:0 268435456 0 0 -2147483648 0;}
-@font-face
 	{font-family:"Cambria Math";
 	panose-1:2 4 5 3 5 4 6 3 2 4;
 	mso-font-charset:0;
@@ -680,69 +684,6 @@ href="file:///C:\Users\Admin\AppData\Local\Temp\msohtmlclip1\01\clip_colorscheme
 	font-size:11.0pt;
 	font-family:"Arial",sans-serif;
 	mso-fareast-font-family:Arial;}
-p.MsoListParagraph, li.MsoListParagraph, div.MsoListParagraph
-	{mso-style-priority:34;
-	mso-style-unhide:no;
-	mso-style-qformat:yes;
-	margin-top:0in;
-	margin-right:0in;
-	margin-bottom:0in;
-	margin-left:.5in;
-	margin-bottom:.0001pt;
-	mso-add-space:auto;
-	line-height:115%;
-	mso-pagination:widow-orphan;
-	font-size:11.0pt;
-	font-family:"Arial",sans-serif;
-	mso-fareast-font-family:Arial;}
-p.MsoListParagraphCxSpFirst, li.MsoListParagraphCxSpFirst, div.MsoListParagraphCxSpFirst
-	{mso-style-priority:34;
-	mso-style-unhide:no;
-	mso-style-qformat:yes;
-	mso-style-type:export-only;
-	margin-top:0in;
-	margin-right:0in;
-	margin-bottom:0in;
-	margin-left:.5in;
-	margin-bottom:.0001pt;
-	mso-add-space:auto;
-	line-height:115%;
-	mso-pagination:widow-orphan;
-	font-size:11.0pt;
-	font-family:"Arial",sans-serif;
-	mso-fareast-font-family:Arial;}
-p.MsoListParagraphCxSpMiddle, li.MsoListParagraphCxSpMiddle, div.MsoListParagraphCxSpMiddle
-	{mso-style-priority:34;
-	mso-style-unhide:no;
-	mso-style-qformat:yes;
-	mso-style-type:export-only;
-	margin-top:0in;
-	margin-right:0in;
-	margin-bottom:0in;
-	margin-left:.5in;
-	margin-bottom:.0001pt;
-	mso-add-space:auto;
-	line-height:115%;
-	mso-pagination:widow-orphan;
-	font-size:11.0pt;
-	font-family:"Arial",sans-serif;
-	mso-fareast-font-family:Arial;}
-p.MsoListParagraphCxSpLast, li.MsoListParagraphCxSpLast, div.MsoListParagraphCxSpLast
-	{mso-style-priority:34;
-	mso-style-unhide:no;
-	mso-style-qformat:yes;
-	mso-style-type:export-only;
-	margin-top:0in;
-	margin-right:0in;
-	margin-bottom:0in;
-	margin-left:.5in;
-	margin-bottom:.0001pt;
-	mso-add-space:auto;
-	line-height:115%;
-	mso-pagination:widow-orphan;
-	font-size:11.0pt;
-	font-family:"Arial",sans-serif;
-	mso-fareast-font-family:Arial;}
 .MsoChpDefault
 	{mso-style-type:export-only;
 	mso-default-props:yes;
@@ -756,149 +697,12 @@ p.MsoListParagraphCxSpLast, li.MsoListParagraphCxSpLast, div.MsoListParagraphCxS
 	line-height:115%;}
 @page WordSection1
 	{size:8.5in 11.0in;
-	margin:83.5pt 64.75pt 170.65pt 71.75pt;
-	mso-header-margin:0in;
+	margin:1.0in 1.0in 1.0in 1.0in;
+	mso-header-margin:.5in;
 	mso-footer-margin:.5in;
-	mso-page-numbers:1;
 	mso-paper-source:0;}
 div.WordSection1
 	{page:WordSection1;}
- /* List Definitions */
- @list l0
-	{mso-list-id:353921707;
-	mso-list-type:hybrid;
-	mso-list-template-ids:-431037100 67698689 67698691 67698693 67698689 67698691 67698693 67698689 67698691 67698693;}
-@list l0:level1
-	{mso-level-number-format:bullet;
-	mso-level-text:;
-	mso-level-tab-stop:none;
-	mso-level-number-position:left;
-	margin-left:.25in;
-	text-indent:-.25in;
-	font-family:Symbol;}
-@list l0:level2
-	{mso-level-number-format:bullet;
-	mso-level-text:o;
-	mso-level-tab-stop:none;
-	mso-level-number-position:left;
-	margin-left:.75in;
-	text-indent:-.25in;
-	font-family:"Courier New";}
-@list l0:level3
-	{mso-level-number-format:bullet;
-	mso-level-text:;
-	mso-level-tab-stop:none;
-	mso-level-number-position:left;
-	margin-left:1.25in;
-	text-indent:-.25in;
-	font-family:Wingdings;}
-@list l0:level4
-	{mso-level-number-format:bullet;
-	mso-level-text:;
-	mso-level-tab-stop:none;
-	mso-level-number-position:left;
-	margin-left:1.75in;
-	text-indent:-.25in;
-	font-family:Symbol;}
-@list l0:level5
-	{mso-level-number-format:bullet;
-	mso-level-text:o;
-	mso-level-tab-stop:none;
-	mso-level-number-position:left;
-	margin-left:2.25in;
-	text-indent:-.25in;
-	font-family:"Courier New";}
-@list l0:level6
-	{mso-level-number-format:bullet;
-	mso-level-text:;
-	mso-level-tab-stop:none;
-	mso-level-number-position:left;
-	margin-left:2.75in;
-	text-indent:-.25in;
-	font-family:Wingdings;}
-@list l0:level7
-	{mso-level-number-format:bullet;
-	mso-level-text:;
-	mso-level-tab-stop:none;
-	mso-level-number-position:left;
-	margin-left:3.25in;
-	text-indent:-.25in;
-	font-family:Symbol;}
-@list l0:level8
-	{mso-level-number-format:bullet;
-	mso-level-text:o;
-	mso-level-tab-stop:none;
-	mso-level-number-position:left;
-	margin-left:3.75in;
-	text-indent:-.25in;
-	font-family:"Courier New";}
-@list l0:level9
-	{mso-level-number-format:bullet;
-	mso-level-text:;
-	mso-level-tab-stop:none;
-	mso-level-number-position:left;
-	margin-left:4.25in;
-	text-indent:-.25in;
-	font-family:Wingdings;}
-@list l1
-	{mso-list-id:895894580;
-	mso-list-type:hybrid;
-	mso-list-template-ids:1586269240 67698703 67698713 67698715 67698703 67698713 67698715 67698703 67698713 67698715;}
-@list l1:level1
-	{mso-level-tab-stop:none;
-	mso-level-number-position:left;
-	margin-left:.25in;
-	text-indent:-.25in;}
-@list l1:level2
-	{mso-level-number-format:alpha-lower;
-	mso-level-tab-stop:none;
-	mso-level-number-position:left;
-	margin-left:.75in;
-	text-indent:-.25in;}
-@list l1:level3
-	{mso-level-number-format:roman-lower;
-	mso-level-tab-stop:none;
-	mso-level-number-position:right;
-	margin-left:1.25in;
-	text-indent:-9.0pt;}
-@list l1:level4
-	{mso-level-tab-stop:none;
-	mso-level-number-position:left;
-	margin-left:1.75in;
-	text-indent:-.25in;}
-@list l1:level5
-	{mso-level-number-format:alpha-lower;
-	mso-level-tab-stop:none;
-	mso-level-number-position:left;
-	margin-left:2.25in;
-	text-indent:-.25in;}
-@list l1:level6
-	{mso-level-number-format:roman-lower;
-	mso-level-tab-stop:none;
-	mso-level-number-position:right;
-	margin-left:2.75in;
-	text-indent:-9.0pt;}
-@list l1:level7
-	{mso-level-tab-stop:none;
-	mso-level-number-position:left;
-	margin-left:3.25in;
-	text-indent:-.25in;}
-@list l1:level8
-	{mso-level-number-format:alpha-lower;
-	mso-level-tab-stop:none;
-	mso-level-number-position:left;
-	margin-left:3.75in;
-	text-indent:-.25in;}
-@list l1:level9
-	{mso-level-number-format:roman-lower;
-	mso-level-tab-stop:none;
-	mso-level-number-position:right;
-	margin-left:4.25in;
-	text-indent:-9.0pt;}
-ol
-	{margin-bottom:0in;}
-ul
-	{margin-bottom:0in;}
 -->
 </style>
 <!--[if gte mso 10]>
@@ -925,159 +729,6 @@ ul
 <body lang=EN-US style='tab-interval:.5in'>
 <!--StartFragment-->
 
-<p class=MsoNormal style='margin-left:1.15pt;line-height:150%;mso-pagination:
-none;border:none;mso-padding-alt:31.0pt 31.0pt 31.0pt 31.0pt;mso-border-shadow:
-yes'><span style='font-size:12.0pt;line-height:150%;font-family:"Calibri",sans-serif;
-mso-ascii-theme-font:major-latin;mso-fareast-font-family:Courier;mso-hansi-theme-font:
-major-latin;mso-bidi-theme-font:major-latin;color:black'>Date/Location: 09-02-2024,
-Savar, Dhaka.<o:p></o:p></span></p>
-
-<p class=MsoNormal style='margin-top:6.35pt;margin-right:0in;margin-bottom:
-0in;margin-left:1.1pt;margin-bottom:.0001pt;text-indent:-.75pt;line-height:
-150%;mso-pagination:none;border:none;mso-padding-alt:31.0pt 31.0pt 31.0pt 31.0pt;
-mso-border-shadow:yes'><span style='font-size:12.0pt;line-height:150%;
-font-family:"Calibri",sans-serif;mso-ascii-theme-font:major-latin;mso-fareast-font-family:
-Courier;mso-hansi-theme-font:major-latin;mso-bidi-theme-font:major-latin;
-color:black'>Attendees: Shagor, Omar, Uosmoy, Babor, Nafiz.<o:p></o:p></span></p>
-
-<p class=MsoNormal style='margin-top:6.35pt;margin-right:0in;margin-bottom:
-0in;margin-left:1.1pt;margin-bottom:.0001pt;text-indent:-.75pt;line-height:
-150%;mso-pagination:none;border:none;mso-padding-alt:31.0pt 31.0pt 31.0pt 31.0pt;
-mso-border-shadow:yes'><span style='font-size:12.0pt;line-height:150%;
-font-family:"Calibri",sans-serif;mso-ascii-theme-font:major-latin;mso-fareast-font-family:
-Courier;mso-hansi-theme-font:major-latin;mso-bidi-theme-font:major-latin;
-color:black'>Start Time: 10:00 PM <o:p></o:p></span></p>
-
-<p class=MsoNormal style='margin-top:6.35pt;margin-right:0in;margin-bottom:
-0in;margin-left:1.1pt;margin-bottom:.0001pt;text-indent:-.75pt;line-height:
-150%;mso-pagination:none;border:none;mso-padding-alt:31.0pt 31.0pt 31.0pt 31.0pt;
-mso-border-shadow:yes'><span style='font-size:12.0pt;line-height:150%;
-font-family:"Calibri",sans-serif;mso-ascii-theme-font:major-latin;mso-fareast-font-family:
-Courier;mso-hansi-theme-font:major-latin;mso-bidi-theme-font:major-latin;
-color:black'>End Time: 10:45 PM <o:p></o:p></span></p>
-
-<p class=MsoNormal style='margin-top:19.7pt;margin-right:0in;margin-bottom:
-0in;margin-left:.4pt;margin-bottom:.0001pt;line-height:150%;mso-pagination:
-none;border:none;mso-padding-alt:31.0pt 31.0pt 31.0pt 31.0pt;mso-border-shadow:
-yes'><b style='mso-bidi-font-weight:normal'><span style='font-size:12.0pt;
-line-height:150%;font-family:"Calibri",sans-serif;mso-ascii-theme-font:major-latin;
-mso-fareast-font-family:Courier;mso-hansi-theme-font:major-latin;mso-bidi-theme-font:
-major-latin;color:black'>Decisions <o:p></o:p></span></b></p>
-
-<p class=MsoNormal style='margin-left:.8pt;line-height:150%;mso-pagination:
-none;border:none;mso-padding-alt:31.0pt 31.0pt 31.0pt 31.0pt;mso-border-shadow:
-yes'><span style='font-size:12.0pt;line-height:150%;font-family:"Calibri",sans-serif;
-mso-ascii-theme-font:major-latin;mso-fareast-font-family:Courier;mso-hansi-theme-font:
-major-latin;mso-bidi-theme-font:major-latin;color:black'>========= <o:p></o:p></span></p>
-
-<p class=MsoListParagraphCxSpFirst style='margin-top:.95pt;margin-right:0in;
-margin-bottom:0in;margin-left:.25in;margin-bottom:.0001pt;mso-add-space:auto;
-text-indent:-.25in;line-height:150%;mso-pagination:none;mso-list:l0 level1 lfo2;
-border:none;mso-padding-alt:31.0pt 31.0pt 31.0pt 31.0pt;mso-border-shadow:yes'><![if !supportLists]><span
-style='font-size:12.0pt;line-height:150%;font-family:Symbol;mso-fareast-font-family:
-Symbol;mso-bidi-font-family:Symbol;color:black'><span style='mso-list:Ignore'>·<span
-style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span></span><![endif]><span style='font-size:12.0pt;line-height:150%;
-font-family:"Calibri",sans-serif;mso-ascii-theme-font:major-latin;mso-fareast-font-family:
-Courier;mso-hansi-theme-font:major-latin;mso-bidi-theme-font:major-latin;
-color:black'>Coding and unit testing of at least one feature.<o:p></o:p></span></p>
-
-<p class=MsoListParagraphCxSpLast style='margin-top:.95pt;margin-right:0in;
-margin-bottom:0in;margin-left:.25in;margin-bottom:.0001pt;mso-add-space:auto;
-text-indent:-.25in;line-height:150%;mso-pagination:none;mso-list:l0 level1 lfo2;
-border:none;mso-padding-alt:31.0pt 31.0pt 31.0pt 31.0pt;mso-border-shadow:yes'><![if !supportLists]><span
-style='font-size:12.0pt;line-height:150%;font-family:Symbol;mso-fareast-font-family:
-Symbol;mso-bidi-font-family:Symbol;color:black'><span style='mso-list:Ignore'>·<span
-style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span></span><![endif]><span style='font-size:12.0pt;line-height:150%;
-font-family:"Calibri",sans-serif;mso-ascii-theme-font:major-latin;mso-fareast-font-family:
-Courier;mso-hansi-theme-font:major-latin;mso-bidi-theme-font:major-latin;
-color:black'>Dividing the work to everyone.<o:p></o:p></span></p>
-
-<p class=MsoNormal style='margin-top:20.15pt;line-height:150%;mso-pagination:
-none;border:none;mso-padding-alt:31.0pt 31.0pt 31.0pt 31.0pt;mso-border-shadow:
-yes'><b style='mso-bidi-font-weight:normal'><span style='font-size:12.0pt;
-line-height:150%;font-family:"Calibri",sans-serif;mso-ascii-theme-font:major-latin;
-mso-fareast-font-family:Courier;mso-hansi-theme-font:major-latin;mso-bidi-theme-font:
-major-latin;color:black'>Actions <o:p></o:p></span></b></p>
-
-<p class=MsoNormal style='margin-left:.8pt;line-height:150%;mso-pagination:
-none;border:none;mso-padding-alt:31.0pt 31.0pt 31.0pt 31.0pt;mso-border-shadow:
-yes'><span style='font-size:12.0pt;line-height:150%;font-family:"Calibri",sans-serif;
-mso-ascii-theme-font:major-latin;mso-fareast-font-family:Courier;mso-hansi-theme-font:
-major-latin;mso-bidi-theme-font:major-latin;color:black'>======= <o:p></o:p></span></p>
-
-<p class=MsoListParagraphCxSpFirst style='margin-top:6.35pt;margin-right:0in;
-margin-bottom:0in;margin-left:.25in;margin-bottom:.0001pt;mso-add-space:auto;
-text-indent:-.25in;line-height:150%;mso-pagination:none;mso-list:l1 level1 lfo1;
-border:none;mso-padding-alt:31.0pt 31.0pt 31.0pt 31.0pt;mso-border-shadow:yes'><![if !supportLists]><span
-style='font-size:12.0pt;line-height:150%;font-family:"Calibri",sans-serif;
-mso-ascii-theme-font:major-latin;mso-fareast-font-family:Calibri;mso-fareast-theme-font:
-major-latin;mso-hansi-theme-font:major-latin;mso-bidi-theme-font:major-latin;
-color:black'><span style='mso-list:Ignore'>1.<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span></span><![endif]><span style='font-size:12.0pt;line-height:150%;
-font-family:"Calibri",sans-serif;mso-ascii-theme-font:major-latin;mso-fareast-font-family:
-Courier;mso-hansi-theme-font:major-latin;mso-bidi-theme-font:major-latin;
-color:black'>Varsity Admin – 1 feature<o:p></o:p></span></p>
-
-<p class=MsoListParagraphCxSpMiddle style='margin-top:6.35pt;margin-right:0in;
-margin-bottom:0in;margin-left:.25in;margin-bottom:.0001pt;mso-add-space:auto;
-text-indent:-.25in;line-height:150%;mso-pagination:none;mso-list:l1 level1 lfo1;
-border:none;mso-padding-alt:31.0pt 31.0pt 31.0pt 31.0pt;mso-border-shadow:yes'><![if !supportLists]><span
-style='font-size:12.0pt;line-height:150%;font-family:"Calibri",sans-serif;
-mso-ascii-theme-font:major-latin;mso-fareast-font-family:Calibri;mso-fareast-theme-font:
-major-latin;mso-hansi-theme-font:major-latin;mso-bidi-theme-font:major-latin;
-color:black'><span style='mso-list:Ignore'>2.<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span></span><![endif]><span style='font-size:12.0pt;line-height:150%;
-font-family:"Calibri",sans-serif;mso-ascii-theme-font:major-latin;mso-fareast-font-family:
-Courier;mso-hansi-theme-font:major-latin;mso-bidi-theme-font:major-latin;
-color:black'>Hall Admin – 1 feature<o:p></o:p></span></p>
-
-<p class=MsoListParagraphCxSpMiddle style='margin-top:6.35pt;margin-right:0in;
-margin-bottom:0in;margin-left:.25in;margin-bottom:.0001pt;mso-add-space:auto;
-text-indent:-.25in;line-height:150%;mso-pagination:none;mso-list:l1 level1 lfo1;
-border:none;mso-padding-alt:31.0pt 31.0pt 31.0pt 31.0pt;mso-border-shadow:yes'><![if !supportLists]><span
-style='font-size:12.0pt;line-height:150%;font-family:"Calibri",sans-serif;
-mso-ascii-theme-font:major-latin;mso-fareast-font-family:Calibri;mso-fareast-theme-font:
-major-latin;mso-hansi-theme-font:major-latin;mso-bidi-theme-font:major-latin;
-color:black'><span style='mso-list:Ignore'>3.<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span></span><![endif]><span style='font-size:12.0pt;line-height:150%;
-font-family:"Calibri",sans-serif;mso-ascii-theme-font:major-latin;mso-fareast-font-family:
-Courier;mso-hansi-theme-font:major-latin;mso-bidi-theme-font:major-latin;
-color:black'>Provost – 1 feature<o:p></o:p></span></p>
-
-<p class=MsoListParagraphCxSpMiddle style='margin-top:6.35pt;margin-right:0in;
-margin-bottom:0in;margin-left:.25in;margin-bottom:.0001pt;mso-add-space:auto;
-text-indent:-.25in;line-height:150%;mso-pagination:none;mso-list:l1 level1 lfo1;
-border:none;mso-padding-alt:31.0pt 31.0pt 31.0pt 31.0pt;mso-border-shadow:yes'><![if !supportLists]><span
-style='font-size:12.0pt;line-height:150%;font-family:"Calibri",sans-serif;
-mso-ascii-theme-font:major-latin;mso-fareast-font-family:Calibri;mso-fareast-theme-font:
-major-latin;mso-hansi-theme-font:major-latin;mso-bidi-theme-font:major-latin;
-color:black'><span style='mso-list:Ignore'>4.<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span></span><![endif]><span style='font-size:12.0pt;line-height:150%;
-font-family:"Calibri",sans-serif;mso-ascii-theme-font:major-latin;mso-fareast-font-family:
-Courier;mso-hansi-theme-font:major-latin;mso-bidi-theme-font:major-latin;
-color:black'>Student – 1 feature<o:p></o:p></span></p>
-
-<p class=MsoListParagraphCxSpLast style='margin-top:6.35pt;margin-right:0in;
-margin-bottom:0in;margin-left:.25in;margin-bottom:.0001pt;mso-add-space:auto;
-text-indent:-.25in;line-height:150%;mso-pagination:none;mso-list:l1 level1 lfo1;
-border:none;mso-padding-alt:31.0pt 31.0pt 31.0pt 31.0pt;mso-border-shadow:yes'><![if !supportLists]><span
-style='font-size:12.0pt;line-height:150%;font-family:"Calibri",sans-serif;
-mso-ascii-theme-font:major-latin;mso-fareast-font-family:Calibri;mso-fareast-theme-font:
-major-latin;mso-hansi-theme-font:major-latin;mso-bidi-theme-font:major-latin;
-color:black'><span style='mso-list:Ignore'>5.<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span></span><![endif]><span style='font-size:12.0pt;line-height:150%;
-font-family:"Calibri",sans-serif;mso-ascii-theme-font:major-latin;mso-fareast-font-family:
-Courier;mso-hansi-theme-font:major-latin;mso-bidi-theme-font:major-latin;
-color:black'>Staff – 1 feature<o:p></o:p></span></p>
-
-<p class=MsoNormal style='margin-top:6.4pt;line-height:150%;mso-pagination:
-none;border:none;mso-padding-alt:31.0pt 31.0pt 31.0pt 31.0pt;mso-border-shadow:
-yes'><span style='font-size:12.0pt;line-height:150%;font-family:"Calibri",sans-serif;
-mso-ascii-theme-font:major-latin;mso-fareast-font-family:Courier;mso-hansi-theme-font:
-major-latin;mso-bidi-theme-font:major-latin;color:black'><o:p>&nbsp;</o:p></span></p>
-
 
 Action | Allocated team   member(s) | deadline
 -- | -- | --
@@ -1088,18 +739,6 @@ Action-4 | Babor | 15/02/2024
 Action-5 | Uosmoy | 15/02/2024
 
 
-
-<p class=MsoNormal style='line-height:150%;mso-pagination:none;border:none;
-mso-padding-alt:31.0pt 31.0pt 31.0pt 31.0pt;mso-border-shadow:yes'><span
-style='font-size:12.0pt;line-height:150%;font-family:"Calibri",sans-serif;
-mso-ascii-theme-font:major-latin;mso-hansi-theme-font:major-latin;mso-bidi-theme-font:
-major-latin;color:black'><o:p>&nbsp;</o:p></span></p>
-
-<p class=MsoNormal style='line-height:150%;mso-pagination:none;border:none;
-mso-padding-alt:31.0pt 31.0pt 31.0pt 31.0pt;mso-border-shadow:yes'><span
-style='font-size:12.0pt;line-height:150%;font-family:"Calibri",sans-serif;
-mso-ascii-theme-font:major-latin;mso-hansi-theme-font:major-latin;mso-bidi-theme-font:
-major-latin;color:black'><o:p>&nbsp;</o:p></span></p>
 
 <!--EndFragment-->
 </body>
