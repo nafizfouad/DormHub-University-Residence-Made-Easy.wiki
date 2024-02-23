@@ -1,11 +1,15 @@
 Date/Location: 09-02-2024, Savar, Dhaka.
+
 Attendees: Shagor, Omar, Uosmoy, Babor, Nafiz.
+
 Start Time: 10:00 PM 
+
 End Time: 10:45 PM 
 
 Decisions 
 =========
 •	Coding and unit testing of at least one feature.
+
 •	Dividing the work to everyone.
 
 Actions 
