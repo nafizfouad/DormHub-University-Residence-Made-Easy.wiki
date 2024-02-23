@@ -1,7 +1,7 @@
- **Date/Location**: 23-02-2024, Savar, Dhaka. br/
- **Attendees**: Shagor, Omar, Uosmoy, Babor, Nafiz. br/
- **Start Time**: 09:00 PM br/
- **End Time**: 09:45 PM br/
+ **Date/Location**: 23-02-2024, Savar, Dhaka. <br/>
+ **Attendees**: Shagor, Omar, Uosmoy, Babor, Nafiz. <br/>
+ **Start Time**: 09:00 PM <br/>
+ **End Time**: 09:45 PM <br/>
 # Daily Task Progress:
 
 ### SH:
