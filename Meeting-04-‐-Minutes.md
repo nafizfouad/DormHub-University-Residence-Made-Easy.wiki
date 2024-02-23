@@ -9,15 +9,16 @@ End Time: 10:45 PM
 Decisions 
 ================== 
 •	A feature, continuous Integration, TDD, Unit testing, Documentation 
+
 •	Dividing the work to everyone.
 
 Actions 
 ================  
-1.	Varsity Admin
-2.	Hall Admin 
-3.	Provost 
-4.	Student 
-5.	Staff 
+1.	Varsity Admin - A feature, continuous Integration, TDD, Unit testing, Documentation 
+2.	Hall Admin - A feature, continuous Integration, TDD, Unit testing, Documentation 
+3.	Provost - A feature, continuous Integration, TDD, Unit testing, Documentation 
+4.	Student - A feature, continuous Integration, TDD, Unit testing, Documentation 
+5.	Staff - A feature, continuous Integration, TDD, Unit testing, Documentation 
 
 Tasks 
 ================  
