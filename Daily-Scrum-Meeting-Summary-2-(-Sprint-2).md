@@ -19,6 +19,6 @@
 * Created an interface for **student** to view status of requests.
 ## MNDM:
 * Cloned the updated branch and updated urls.py of **Staff** App.
-* Implemented the** Scheduling Requests** feature.
+* Implemented the **Scheduling Requests** feature.
 * Created an interface for Staff to view status of requests.
 
