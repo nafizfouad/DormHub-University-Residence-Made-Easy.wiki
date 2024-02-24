@@ -4,10 +4,13 @@
 **End Time:** 09:45 PM <br/>
 # Daily Task Progress:
 ## SH:
-* Cloned the main branch and updated the **Varsity_Admin** model
+* Cloned the main branch and updated the **Varsity_Admin** model.
+* Created tests for **Varsity_Admin** model.
+* Created tests for **Student** model.
 ## OFR:
 * Integrated tests for **Hall_Admin** app.
-* Dry run tests for models.py.
+* Dry ran tests for models.py.
+* Created tests for **Provost** model.
 ## NFSE:
 * Cloned the updated branch and created the views.py for Swapping rooms.
 * Implemented the **Swapping Rooms** feature.
